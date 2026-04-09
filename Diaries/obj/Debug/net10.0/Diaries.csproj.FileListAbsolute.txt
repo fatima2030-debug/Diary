@@ -1,0 +1,15 @@
+C:\Users\TEEMAH\source\repos\Diaries\Diaries\bin\Debug\net10.0\Diaries.exe
+C:\Users\TEEMAH\source\repos\Diaries\Diaries\bin\Debug\net10.0\Diaries.deps.json
+C:\Users\TEEMAH\source\repos\Diaries\Diaries\bin\Debug\net10.0\Diaries.runtimeconfig.json
+C:\Users\TEEMAH\source\repos\Diaries\Diaries\bin\Debug\net10.0\Diaries.dll
+C:\Users\TEEMAH\source\repos\Diaries\Diaries\bin\Debug\net10.0\Diaries.pdb
+C:\Users\TEEMAH\source\repos\Diaries\Diaries\obj\Debug\net10.0\Diaries.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\TEEMAH\source\repos\Diaries\Diaries\obj\Debug\net10.0\Diaries.AssemblyInfoInputs.cache
+C:\Users\TEEMAH\source\repos\Diaries\Diaries\obj\Debug\net10.0\Diaries.AssemblyInfo.cs
+C:\Users\TEEMAH\source\repos\Diaries\Diaries\obj\Debug\net10.0\Diaries.csproj.CoreCompileInputs.cache
+C:\Users\TEEMAH\source\repos\Diaries\Diaries\obj\Debug\net10.0\Diaries.sourcelink.json
+C:\Users\TEEMAH\source\repos\Diaries\Diaries\obj\Debug\net10.0\Diaries.dll
+C:\Users\TEEMAH\source\repos\Diaries\Diaries\obj\Debug\net10.0\refint\Diaries.dll
+C:\Users\TEEMAH\source\repos\Diaries\Diaries\obj\Debug\net10.0\Diaries.pdb
+C:\Users\TEEMAH\source\repos\Diaries\Diaries\obj\Debug\net10.0\Diaries.genruntimeconfig.cache
+C:\Users\TEEMAH\source\repos\Diaries\Diaries\obj\Debug\net10.0\ref\Diaries.dll
