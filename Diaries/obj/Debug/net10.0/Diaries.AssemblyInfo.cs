@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Diaries")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f67e5e9b124575999177381e7ff5aee5db541a73")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+69479ddf15702495e9f9e9c55fb331e5afbc7f9a")]
 [assembly: System.Reflection.AssemblyProductAttribute("Diaries")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Diaries")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
