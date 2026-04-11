@@ -1,7 +1,4 @@
-﻿using Microsoft.CodeAnalysis.Options;
-using Microsoft.VisualBasic.FileIO;
-
-Console.WriteLine("_____________Welcome To My Personal Diary Manager------------");
+﻿Console.WriteLine("_____________Welcome To My Personal Diary Manager------------");
 List<string> diaryEntries = new List<string>();
 bool running = true;
 {
@@ -70,13 +67,4 @@ else
 
  //Option 4               
     Console.WriteLine("Goodbye!");
-    running = false;
-  // break;
-
-
-
-
-
-
-
-
+running = false;
